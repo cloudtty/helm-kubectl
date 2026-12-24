@@ -9,6 +9,8 @@ on:
 
 jobs:
   dockerHubDescription:
+    # Only publish Docker Hub metadata from the upstream repository.
+    if: github.repository == 'dtzar/helm-kubectl'
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v6
